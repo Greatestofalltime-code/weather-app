@@ -5,7 +5,7 @@ import WeatherCard from "./components/WeatherCard";
 import LoadingSpinner from "./components/LoadingSpinner";
 import ErrorMessage from "./components/ErrorMessage";
 
-const API_KEY = "aa5e813b1847c59c3300507accdd89cb";
+const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 const BASE_URL = "https://api.openweathermap.org/data/2.5";
 
 function App() {
